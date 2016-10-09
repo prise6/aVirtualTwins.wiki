@@ -7,6 +7,7 @@ _This is the content of the `full-example` vignette._
 
 * Introduction
 * Quick Preview
+* Sepsis Dataset
 * Create Object VT
 * Step One : Estimate
 * Step Two : Explain
