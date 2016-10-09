@@ -14,3 +14,5 @@ _This is the content of the `full-example` vignette._
 * Questions
 
 Please contact me if needed.
+
+_PS: rendering of maths equation are terrible, sorry for that. But they aren't hard to read inline._
